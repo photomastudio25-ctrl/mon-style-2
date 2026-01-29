@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر فوريفر الصحي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --main:#4d3f03;
+    --gold:#c9a24d;
+    --bg:#f5f7f6;
+}
+
+body{
+    margin:0;
+    font-family:'Cairo',sans-serif;
+    background:var(--bg);
+    color:#333;
+}
+
+header{
+    background:#fff;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+header img{
+    width:90px;
+    margin-bottom:10px;
+}
+
+header h1{
+    margin:0;
+    color:var(--main);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product:hover{transform:translateY(-6px)}
+
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-content{
+    padding:15px;
+}
+
+.product h3{
+    margin:0;
+    color:var(--main);
+}
+
+.product p{
+    font-size:14px;
+    line-height:1.7;
+}
+
+.price{
+    color:var(--gold);
+    font-size:18px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    background:var(--main);
+    color:#fff;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{opacity:.9}
+
+.cart{
+    background:#fff;
+    margin-top:35px;
+    padding:20px;
+    border-radius:16px;
+}
+
+.cart h2{
+    margin-top:0;
+    color:var(--main);
+}
+
+.cart-item{
+    border-bottom:1px solid #ddd;
+    padding:6px 0;
+}
+
+select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+}
+
+.whatsapp{
+    background:#2f3002;
+    margin-top:15px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <!-- لوغو المتجر -->
+    <img src="sante et beaute (2).png" alt="Logo">
+    <h1>متجر فوريفر الصحي</h1>
+    <p>منتجات طبيعية لدعم صحتك وحيويتك</p>
+</header>
+
+<div class="container">
+
+<section class="products">
+
+<div class="product">
+<img src="ARGI +.jpg">
+<div class="product-content">
+<h3>ARGI+</h3>
+<p>مكمل غذائي غني بـ L-Arginine يدعم الدورة الدموية، يزيد الطاقة ويحسن صحة القلب.</p>
+<div class="price">935 درهم</div>
+<button onclick="addToCart('ARGI+ - 935 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+<div class="product">
+<img src="FIELDS OF GREENS.jpg">
+<div class="product-content">
+<h3>Fields of Greens</h3>
+<p>مزيج طبيعي من الخضروات الغنية بالألياف لدعم الهضم وتنقية الجسم.</p>
+<div class="price">196 درهم</div>
+<button onclick="addToCart('Fields of Greens -196 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+<div class="product">
+<img src="For ever A-Beta-Car E.jpg">
+<div class="product-content">
+<h3>Forever A Beta-Car E</h3>
+<p>مضاد أكسدة قوي يدعم صحة البشرة، النظر ويقوي جهاز المناعة.</p>
+<div class="price">310 درهم</div>
+<button onclick="addToCart('Forever A Beta-Car E - 310 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+<div class="product">
+<img src="FOR EVER ALOE VERA GEL.jpg">
+<div class="product-content">
+<h3>Forever Aloe Vera Gel</h3>
+<p>جل الصبار الطبيعي لدعم الجهاز الهضمي وتقوية المناعة.</p>
+<div class="price">450 درهم</div>
+<button onclick="addToCart('Aloe Vera Gel - 425 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+<div class="product">
+<img src="FOR EVER THERM.jpg">
+<div class="product-content">
+<h3>Forever Therm</h3>
+<p>يساعد على تعزيز الحرق، زيادة الطاقة ودعم التحكم في الوزن.</p>
+<div class="price">488 درهم</div>
+<button onclick="addToCart('Forever Therm -488 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+<div class="product">
+<img src="forever kids.jpg">
+<div class="product-content">
+<h3>Forever Kids</h3>
+<p>فيتامينات متكاملة للأطفال بنكهة لذيذة لنمو صحي وطاقة يومية.</p>
+<div class="price">227 درهم</div>
+<button onclick="addToCart('Forever Kids - 227 درهم')">إضافة للسلة</button>
+</div>
+</div>
+
+</section>
+
+<div class="cart">
+<h2>🛒 سلة الطلب</h2>
+<div id="cartItems"></div>
+
+<label>طريقة الدفع</label>
+<select id="payment">
+<option>الدفع عند الاستلام</option>
+<option>تحويل بنكي</option>
+</select>
+
+<button class="whatsapp" onclick="sendWhatsApp()">إرسال الطلب عبر واتساب</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 متجر فوريفر الصحي – جميع الحقوق محفوظة
+</footer>
+
+<script>
+let cart=[];
+
+function addToCart(item){
+    cart.push(item);
+    displayCart();
+}
+
+function displayCart(){
+    let box=document.getElementById("cartItems");
+    box.innerHTML="";
+    cart.forEach(i=>{
+        box.innerHTML+=`<div class="cart-item">${i}</div>`;
+    });
+}
+
+function sendWhatsApp(){
+    let payment=document.getElementById("payment").value;
+    let msg="طلب جديد:%0A"+cart.join("%0A")+"%0Aطريقة الدفع: "+payment;
+    window.open("https://wa.me/212652839970?text="+msg,"_blank");
+}
+</script>
+
+</body>
+</html>
